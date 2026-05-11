@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+    <name>Take it to storage! (Continued)</name>
+    <author>ShipovskijKorp</author>
+    <packageId>shipovskijkorp.takeittostorage.continued</packageId>
+    <description>
+A small bill-control mod focused on choosing where crafting bills pull their ingredients from.
+
+Adds a "Take from" selector to production bill configuration:
+- Any nearest source: use the closest valid ingredient, even outside stockpiles.
+- Best stockpile: prefer higher-priority storage, then nearest item.
+- Nearest stockpile: use the nearest stored item, ignoring priority.
+- Specific storage group: restrict ingredients to a selected storage/shelf group.
+- Specific storage: restrict ingredients to a selected stockpile zone. Individual shelves are hidden from the selector, matching vanilla-style storage choices.
+
+This is a fresh continued/reworked version made for RimWorld 1.6.
+    </description>
+
+    <supportedVersions>
+        <li>1.6</li>
+    </supportedVersions>
+
+    <modDependencies>
+        <li>
+            <packageId>brrainz.harmony</packageId>
+            <displayName>Harmony</displayName>
+            <steamWorkshopUrl>https://steamcommunity.com/workshop/filedetails/?id=2009463077</steamWorkshopUrl>
+            <downloadUrl>https://github.com/pardeike/HarmonyRimWorld/releases/latest</downloadUrl>
+        </li>
+    </modDependencies>
+</ModMetaData>

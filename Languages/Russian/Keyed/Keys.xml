@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+    <TITS.TakeFrom.Button>Брать из: {0}</TITS.TakeFrom.Button>
+    <TITS.TakeFrom.Tooltip>Выбор источника ингредиентов для этого крафта.</TITS.TakeFrom.Tooltip>
+    <TITS.TakeFrom.Any>Любой источник</TITS.TakeFrom.Any>
+    <TITS.TakeFrom.BestStockpile>Лучший склад</TITS.TakeFrom.BestStockpile>
+    <TITS.TakeFrom.NearestStockpile>Ближайший склад</TITS.TakeFrom.NearestStockpile>
+    <TITS.TakeFrom.Group>Группа: {0}</TITS.TakeFrom.Group>
+    <TITS.TakeFrom.Storage>Зона склада: {0}</TITS.TakeFrom.Storage>
+    <TITS.TakeFrom.Menu.Group>Группа хранилищ</TITS.TakeFrom.Menu.Group>
+    <TITS.TakeFrom.Menu.Storage>Зона склада</TITS.TakeFrom.Menu.Storage>
+    <TITS.TakeFrom.UnnamedStorage>Безымянный склад</TITS.TakeFrom.UnnamedStorage>
+</LanguageData>
